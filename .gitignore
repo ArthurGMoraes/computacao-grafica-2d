@@ -1,0 +1,15 @@
+﻿# Binários e mídia (distribuídos fora do repositório)
+*.exe
+*.zip
+*.mp4
+
+# Build
+build/
+cmake-build-*/
+*.o
+*.obj
+
+# IDEs
+.vs/
+.vscode/
+.idea/
